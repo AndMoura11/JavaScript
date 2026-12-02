@@ -1,2 +1,2 @@
 # JavaScript
- Curso de JavaScript do Curso em vídeo
+ Curso de JavaScript by Curso em vídeo
